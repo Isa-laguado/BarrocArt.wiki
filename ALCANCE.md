@@ -10,3 +10,4 @@ barrocos junto con sus imágenes o sus pinturas.
      Nivel 3: El usuario deberá responder una serie de preguntas en el cual, si responde
 correctamente el dragón lanzará fuego y destruirá el obstáculo (La respuesta) y pasará al
 siguiente, si responde mal morirá y deberás volver a iniciar.
+
