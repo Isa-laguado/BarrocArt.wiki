@@ -1,4 +1,4 @@
-![](https://i.picasion.com/pic91/18daedf1337377c86a17349fe9747b71.gif)BarrocArt contiene un logotipo que es un pincel lleno de colores, expresa la creatividad y una de las herramientas más utilizadas, tiene una pantalla de inicio contiene 3 botones, el primero es para las instrucciones, el segundo para jugar y el tercero para los créditos.
+BarrocArt contiene un logotipo que es un pincel lleno de colores, expresa la creatividad y una de las herramientas más utilizadas, tiene una pantalla de inicio contiene 3 botones, el primero es para las instrucciones, el segundo para jugar y el tercero para los créditos.
  Instrucciones: Va a ver una breve descripción respecto a cada nivel de la app didáctica.
 Programadores:   Isabela Laguado, Samuel Aguirre y Daniel Duque.
      Nivel 1: El usuario resolverá el rompecabezas de acuerdo a la imagen que observa, al
@@ -10,4 +10,8 @@ barrocos junto con sus imágenes o sus pinturas.
      Nivel 3: El usuario deberá responder una serie de preguntas en el cual, si responde
 correctamente el dragón lanzará fuego y destruirá el obstáculo (La respuesta) y pasará al
 siguiente, si responde mal morirá y deberás volver a iniciar.
+![](https://i.picasion.com/pic91/18daedf1337377c86a17349fe9747b71.gif)
+
+
+
 
