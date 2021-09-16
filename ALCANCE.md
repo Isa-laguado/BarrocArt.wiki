@@ -21,6 +21,7 @@ siguiente, si responde mal morirá y deberás volver a iniciar.
 
 
 PROTIPOS SUCIOS 
+![](https://i.picasion.com/pic91/2327d3eda95ef08ef9fa44cbb2bfc5e2.gif)
 
 
 
