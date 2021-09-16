@@ -1,4 +1,4 @@
-BarrocArt contiene un logotipo que es un pincel lleno de colores, expresa la creatividad y una de las herramientas más utilizadas, tiene una pantalla de inicio contiene 3 botones, el primero es para las instrucciones, el segundo para jugar y el tercero para los créditos.
+![](MAPA DE NAVEGACIÓN )BarrocArt contiene un logotipo que es un pincel lleno de colores, expresa la creatividad y una de las herramientas más utilizadas, tiene una pantalla de inicio contiene 3 botones, el primero es para las instrucciones, el segundo para jugar y el tercero para los créditos.
  Instrucciones: Va a ver una breve descripción respecto a cada nivel de la app didáctica.
 Programadores:   Isabela Laguado, Samuel Aguirre y Daniel Duque.
      Nivel 1: El usuario resolverá el rompecabezas de acuerdo a la imagen que observa, al
