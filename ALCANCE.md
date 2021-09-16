@@ -20,6 +20,8 @@ correctamente el dragón lanzará fuego y destruirá el obstáculo (La respuesta
 siguiente, si responde mal morirá y deberás volver a iniciar.
 
 
+PROTIPOS SUCIOS 
+
 
 
 
