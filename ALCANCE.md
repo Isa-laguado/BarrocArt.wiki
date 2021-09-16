@@ -5,17 +5,17 @@ BarrocArt contiene un logotipo que es un pincel lleno de colores, expresa la cre
 Programadores:   Isabela Laguado, Samuel Aguirre y Daniel Duque.
 
 
-     Nivel 1: El usuario resolverá el rompecabezas de acuerdo a la imagen que observa, al
+Nivel 1: El usuario resolverá el rompecabezas de acuerdo a la imagen que observa, al
 lado derecho del rompecabezas, tendrá una información relevante sobre el barroco, una vez
 complete el rompecabezas el usuario deberá proseguir a leer la información sobre el barroco y
 avanzará al siguiente nivel.
 
 
-    Nivel 2: El usuario hará un arrastra y pega llevando los nombres de los artistas
+Nivel 2: El usuario hará un arrastra y pega llevando los nombres de los artistas
 barrocos junto con sus imágenes o sus pinturas.
 
 
-     Nivel 3: El usuario deberá responder una serie de preguntas en el cual, si responde
+Nivel 3: El usuario deberá responder una serie de preguntas en el cual, si responde
 correctamente el dragón lanzará fuego y destruirá el obstáculo (La respuesta) y pasará al
 siguiente, si responde mal morirá y deberás volver a iniciar.
 
