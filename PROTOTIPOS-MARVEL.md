@@ -16,4 +16,28 @@ INSTRUCCIONES
 
 CREDITOS
 
+![](https://i.picasion.com/pic91/1ba6b872eb6e51034200d103ac37ef3c.gif)
+
+LOGIN 
+
+![](https://i.picasion.com/pic91/1bc8f9a29c1417ca1059bcafafed2b4e.gif)
+
+NIVEL 1
+
 ![](
+
+NIVEL 2(FASE 1)
+
+![](https://i.picasion.com/pic91/501a34773aa1a88059b5ddd8e66c020e.gif)
+
+NIVEL 2(FASE 2)
+
+![](https://i.picasion.com/pic91/bf3e3fcbaf428e8ad903b656ca841b5a.gif)
+
+NIVEL 3
+
+![](
+
+FELICITACIONES 
+
+![](https://i.picasion.com/pic91/d41461d529e6c9cd9374f77e7a3088a3.gif)
