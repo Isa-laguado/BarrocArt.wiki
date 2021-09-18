@@ -14,9 +14,9 @@ INSTRUCCIONES
 
 ![](https://i.picasion.com/pic91/8ce47fcc7c01e4e4048c71848bdc0609.gif)
 
-LOGIN 
+CREDITOS
 
-![](https://i.picasion.com/pic91/1bc8f9a29c1417ca1059bcafafed2b4e.gif)
+![](https://i.picasion.com/pic91/09a45f7f71221f14de07b3b8f9a682c4.gif)
 
 NIVEL 1
 
