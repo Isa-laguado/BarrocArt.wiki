@@ -6,9 +6,9 @@ LOGIN
 
 ![](https://i.picasion.com/pic91/66c14c2d398ead327b132caf718ca459.gif)
 
-INSTRUCCIONES
+PANTALLA DE INICIO 
 
-![](https://i.picasion.com/pic91/0fc09a2782ffbde7a3da28a627256964.gif)
+![](https://i.picasion.com/pic91/df00d976da70f45b42a9d21091d880df.gif)
 
 CREDITOS
 
