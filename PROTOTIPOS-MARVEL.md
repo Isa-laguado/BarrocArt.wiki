@@ -28,9 +28,9 @@
 
                         NIVEL 2(FASE 2)
 
-![](https://i.picasion.com/pic91/bf3e3fcbaf428e8ad903b656ca841b5a.gif)
+![](https://i.picasion.com/pic91/5f50f58285fa3f956084d5897e3af20e.gif)
 
-NIVEL 3
+                        NIVEL 3
 
 ![](https://i.picasion.com/pic91/e661c162be5db6be73f63ac6927f0b6b.gif)
 
