@@ -10,9 +10,9 @@ PANTALLA DE INICIO
 
 ![](https://i.picasion.com/pic91/df00d976da70f45b42a9d21091d880df.gif)
 
-CREDITOS
+INSTRUCCIONES 
 
-![](https://i.picasion.com/pic91/1ba6b872eb6e51034200d103ac37ef3c.gif)
+![](https://i.picasion.com/pic91/8ce47fcc7c01e4e4048c71848bdc0609.gif)
 
 LOGIN 
 
