@@ -2,9 +2,9 @@ LOGO
 
 ![](https://i.picasion.com/pic91/68fa308a3852cd8666098a34dd6656ac.gif)
 
-PANTALLA DE INICIO
+LOGIN
 
-![](https://i.picasion.com/pic91/fa9d7dafc7f499f9953bd28bffd103c9.gif)
+![](https://i.picasion.com/pic91/66c14c2d398ead327b132caf718ca459.gif)
 
 INSTRUCCIONES
 
