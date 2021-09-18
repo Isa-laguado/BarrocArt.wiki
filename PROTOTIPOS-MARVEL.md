@@ -1,26 +1,26 @@
-LOGO
+                         LOGO
 
 ![](https://i.picasion.com/pic91/68fa308a3852cd8666098a34dd6656ac.gif)
 
-LOGIN
+                         LOGIN
 
 ![](https://i.picasion.com/pic91/66c14c2d398ead327b132caf718ca459.gif)
 
-PANTALLA DE INICIO 
+                         PANTALLA DE INICIO 
 
 ![](https://i.picasion.com/pic91/df00d976da70f45b42a9d21091d880df.gif)
 
-INSTRUCCIONES 
+                         INSTRUCCIONES 
 
 ![](https://i.picasion.com/pic91/8ce47fcc7c01e4e4048c71848bdc0609.gif)
 
-CREDITOS
+                         CREDITOS
 
 ![](https://i.picasion.com/pic91/09a45f7f71221f14de07b3b8f9a682c4.gif)
 
-NIVEL 1
+                         NIVEL 1
 
-![](https://i.picasion.com/pic91/78cb7a0261fe97f19871b7073871d46f.gif)
+![](https://i.picasion.com/pic91/1d119b093f54cebb9ff88a524ba28550.gif)
 
 NIVEL 2(FASE 1)
 
