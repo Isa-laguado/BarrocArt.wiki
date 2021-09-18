@@ -1,10 +1,6 @@
 LOGO
 
-![](https://i.picasion.com/pic91/e6df6a6ba827a97c25ca6693f8f58e3f.gif)
-
-BOTONES
-
-![](https://i.picasion.com/pic91/d2c1ba39477f30bbc3e9cad1c1e45ea6.gif)
+![](https://i.picasion.com/pic91/68fa308a3852cd8666098a34dd6656ac.gif)
 
 PANTALLA DE INICIO
 
