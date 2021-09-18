@@ -22,11 +22,11 @@
 
 ![](https://i.picasion.com/pic91/1d119b093f54cebb9ff88a524ba28550.gif)
 
-NIVEL 2(FASE 1)
+                        NIVEL 2(FASE 1)
 
-![](https://i.picasion.com/pic91/501a34773aa1a88059b5ddd8e66c020e.gif)
+![](https://i.picasion.com/pic91/9f8654141035d7e5755dea88902e53db.gif)
 
-NIVEL 2(FASE 2)
+                        NIVEL 2(FASE 2)
 
 ![](https://i.picasion.com/pic91/bf3e3fcbaf428e8ad903b656ca841b5a.gif)
 
