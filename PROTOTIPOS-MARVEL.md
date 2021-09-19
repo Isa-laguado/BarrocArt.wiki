@@ -12,7 +12,7 @@
 
                          INSTRUCCIONES 
 
-![](https://i.picasion.com/pic91/8ce47fcc7c01e4e4048c71848bdc0609.gif)
+![](https://i.picasion.com/pic91/50ba26832c15b692904f03402936eb0f.gif)
 
                          CREDITOS
 
